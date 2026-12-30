@@ -36,6 +36,12 @@
   <a href="https://github.com/AmaanShikalgar/ship-legal"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/shiplegal-light.svg"><img src="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/shiplegal-dark.svg" width="100%" alt="ship-legal: Agent skill that drafts legal docs from what your code really does"></picture></a>
 </p>
 
+## Contributions
+
+<p align="center">
+  <a href="https://github.com/czl9707/gh-space-shooter"><img src="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/space-shooter/space-shooter.gif" width="100%" alt="A spaceship shooting down my GitHub contribution graph, updated daily. Made with gh-space-shooter."></a>
+</p>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/amaan-shikalgar/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/linkedin-light.svg"><img src="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/linkedin-dark.svg" width="32%" alt="LinkedIn"></picture></a>
   <a href="https://x.com/AmaanShikalgar1"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/x-light.svg"><img src="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/x-dark.svg" width="32%" alt="X"></picture></a>

@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://amaanshikalgar.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/site-light.svg"><img src="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/site-dark.svg" width="100%" alt="amaan-shikalgar.vercel.app: My portfolio, with every project explained"></picture></a>
+  <a href="https://amaanshikalgar.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/site-light.svg"><img src="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/site-dark.svg" width="100%" alt="amaanshikalgar.com: My portfolio, with every project explained"></picture></a>
 </p>
 
 ## Projects

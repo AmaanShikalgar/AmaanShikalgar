@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://amaan-shikalgar.vercel.app"><img src="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/hero.svg" width="100%" alt="Amaan Shikalgar, full-stack and AI engineer. Associate Software Engineer Intern at CloudHub."></a>
+  <a href="https://amaanshikalgar.com"><img src="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/hero.svg" width="100%" alt="Amaan Shikalgar, full-stack and AI engineer. Associate Software Engineer Intern at CloudHub."></a>
 </p>
 
 <p align="center">
-  <a href="https://amaan-shikalgar.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/site-light.svg"><img src="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/site-dark.svg" width="100%" alt="amaan-shikalgar.vercel.app: My portfolio, with every project explained"></picture></a>
+  <a href="https://amaanshikalgar.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/site-light.svg"><img src="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/site-dark.svg" width="100%" alt="amaan-shikalgar.vercel.app: My portfolio, with every project explained"></picture></a>
 </p>
 
 ## Projects
@@ -45,5 +45,5 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/amaan-shikalgar/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/linkedin-light.svg"><img src="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/linkedin-dark.svg" width="32%" alt="LinkedIn"></picture></a>
   <a href="https://x.com/AmaanShikalgar1"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/x-light.svg"><img src="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/x-dark.svg" width="32%" alt="X"></picture></a>
-  <a href="https://amaan-shikalgar.vercel.app/resume.pdf"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/resume-light.svg"><img src="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/resume-dark.svg" width="32%" alt="Résumé"></picture></a>
+  <a href="https://amaanshikalgar.com/resume.pdf"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/resume-light.svg"><img src="https://raw.githubusercontent.com/AmaanShikalgar/AmaanShikalgar/main/assets/resume-dark.svg" width="32%" alt="Résumé"></picture></a>
 </p>
